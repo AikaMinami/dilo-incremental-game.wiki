@@ -60,6 +60,11 @@ Menetapkan objek sebagai resource, kemudian menetapkan cost yang diperlukan untu
 Solusi yang dipilih berada pada class ResourceController.cs yang mana mencakup program untuk unlock dan upgrade objek.
 
 4	Technical Design
+
 4.1	Class Diagram
 
+![Class Diagram](https://github.com/AikaMinami/dilo-incremental-game/blob/master/incrementalgameclassdiagram.png)
+
 4.2	Activity Diagram
+
+![Activity Diagram](https://github.com/AikaMinami/dilo-incremental-game/blob/master/activitydiagram.png)
